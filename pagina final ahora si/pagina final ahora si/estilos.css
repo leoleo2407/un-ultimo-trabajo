@@ -1,0 +1,514 @@
+body,
+html {
+    margin: 0px;
+    padding: 0px;
+    scroll-behavior: smooth;
+}
+
+.contenedor1 {
+    display: flex;
+    min-height: 100vh;
+    background-color: #F8FFA1;
+    align-items: center;
+    justify-content: center;
+    border-top: 2px solid rgba(0, 0, 0, 0.8);
+    border-right: 2px solid rgba(0, 0, 0, 0.8);
+    border-left: 2px solid rgba(0, 0, 0, 0.8);
+}
+
+.titulo1 {
+    margin: 0px;
+    text-align: center;
+    font-family: "Patrick Hand", cursive;
+    font-weight: 400;
+    font-style: normal;
+    background-color: white;
+    color: #F8FFA1;
+    font-size: 60px;
+    padding: 60px;
+    border: 1px solid rgba(0, 0, 0, 0.8);
+    -webkit-text-stroke: 1px rgba(0, 0, 0, 0.8);
+}
+
+nav {
+    background-color: white;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.8);
+    border-right: 2px solid rgba(0, 0, 0, 0.8);
+    border-left: 2px solid rgba(0, 0, 0, 0.8);
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    justify-content: space-evenly;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    flex: 1;
+}
+
+nav a {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    color: #F8FFA1;
+    font-family: "Patrick Hand";
+    font-size: 30px;
+    font-weight: bold;
+    padding: 15px;
+    -webkit-text-stroke: 0.2px rgba(0, 0, 0, 0.8);
+}
+
+nav a{
+    transition:
+        background-color 0.4s ease,
+        color 0.4s ease,
+        transform 0.4s ease;
+}
+
+nav a.activo {
+    background-color: #F8FFA1;
+    color: #ffffff;
+    -webkit-text-stroke: 0.2px rgba(0, 0, 0, 0.8);
+    border-radius: 10px;
+}
+
+.contenedor2 {
+    background-color: white;
+    margin: 40px;
+    padding: 40px;
+    border: 3px solid rgba(0, 0, 0, 0.8);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.8);
+}
+
+.contenedor2 h1 {
+    font-family: "Patrick Hand", cursive;
+    font-size: 50px;
+    margin-top: 0;
+    color: #F8FFA1;
+    -webkit-text-stroke: 1px rgba(0, 0, 0, 0.8);
+}
+
+.contenedor2 p {
+    font-family: "Patrick Hand", cursive;
+    font-size: 28px;
+    line-height: 1.88;
+    color: rgba(0, 0, 0, 0.8);
+    text-align: justify;
+}
+
+.contenedor2 {
+    background-color: white;
+    background-image: repeating-linear-gradient(to bottom,
+            transparent,
+            transparent 49px,
+            rgba(0, 0, 0, 0.4) 50px);
+}
+
+.contenedor3 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+}
+
+.contenedor3 img {
+    width: 350px;
+    padding: 10px;
+    background: white;
+    border: 2px solid black;
+    transform: rotate(3deg);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.experiencias {
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.experiencias h1 {
+    font-family: "Patrick Hand", cursive;
+    font-size: 55px;
+    margin-bottom: 10px;
+    color: #000000;
+}
+
+.experiencias h1 {
+    position: relative;
+    display: inline-block;
+    font-family: "Patrick Hand", cursive;
+    font-size: 55px;
+    z-index: -1;
+}
+
+.experiencias h1::before {
+    content: "";
+    position: absolute;
+    left: -60px;
+    right: -60px;
+    top: 15%;
+    height: 80%;
+    background: rgba(248, 255, 161, 0.85);
+    transform: rotate(-1.5deg);
+    clip-path: polygon(2% 20%,
+            98% 0%,
+            100% 80%,
+            3% 100%);
+    z-index: -1;
+}
+
+.subtitulo {
+    font-size: 25px;
+    margin-bottom: 60px;
+    color: #555;
+    font-weight: bold;
+}
+
+.contenedor-experiencias {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+}
+
+.tarjeta {
+    position: relative;
+    width: 380px;
+    background-color: #FFF;
+    background-image:
+        repeating-linear-gradient(transparent 0px,
+            transparent 29px,
+            #d6e6ff 30px);
+    padding: 35px 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, .15);
+}
+
+.nombre {
+    position: absolute;
+    top: -18px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #F8FFA1;
+    padding: 8px 30px;
+    border-radius: 4px;
+    font-family: "Patrick Hand", cursive;
+    font-size: 28px;
+    font-weight: bold;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, .15);
+}
+
+.contenido {
+    display: flex;
+    gap: 20px;
+}
+
+.columna {
+    flex: 1;
+    text-align: left;
+}
+
+
+.columna h3 {
+    font-family: "Patrick Hand", cursive;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.columna p {
+    line-height: 1.6;
+    color: #444;
+}
+
+@media (max-width: 900px) {
+
+    .tarjeta {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .contenido {
+        flex-direction: column;
+    }
+
+    .mala {
+        border-left: none;
+        border-top: 2px solid #ddd;
+        padding-left: 0;
+        padding-top: 20px;
+    }
+}
+
+.contprofe{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.tituloprofe{
+    position: relative;
+    display: inline-block;
+    background: #F8FFA1;
+    padding: 18px 45px;
+    font-family: "Patrick Hand", cursive;
+    font-size: 55px;
+    color: #000;
+    transform: rotate(-2deg);
+    box-shadow: 6px 6px 15px rgba(0,0,0,.25);
+}
+
+.tituloprofe::before{
+    content: "";
+    position: absolute;
+    width: 100px;
+    height: 25px;
+    background: rgba(255,255,255,.5);
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%) rotate(4deg);
+    border: 1px solid rgba(0,0,0,.1);
+}
+
+.profesor {
+    padding: 80px 40px; 
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.fila {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+
+.foto img {
+    width: 280px;
+    padding: 10px;
+    background: white;
+    border: 2px solid black;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.post {
+    position: relative;
+    width: 320px;
+    min-height: 320px;
+    padding: 25px;
+    font-family: "Patrick Hand", cursive;
+    font-size: 22px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.8);
+    line-height: 1.2;
+    text-align: justify;
+}
+
+.fila:nth-child(1) .post {
+    background: #9debff;
+    transform: rotate(-2deg)
+}
+
+.fila:nth-child(2) .post {
+    background: #dd6bfa;
+    transform: rotate(0.7deg);
+}
+
+.fila:nth-child(3) .post {
+    background: #79ff8b;
+    transform: rotate(1deg);
+}
+
+.fila:nth-child(4) .post {
+    background: #F9FF38;
+    transform: rotate(-3deg);
+}
+
+.fila:nth-child(5) .post {
+    background: #FFB8D9;
+    transform: rotate(2.5deg);
+}
+
+.fila:nth-child(6) .post {
+    background: #FF7878;
+    transform: rotate(-0.5deg);
+}
+
+.fila:nth-child(7) .post {
+    background: #00FF73;
+    transform: rotate(-3deg);
+}
+
+.fila:nth-child(8) .post {
+    background: #BB61FF;
+    transform: rotate(3.5deg);
+}
+
+.fila:nth-child(9) .post {
+    background: #0073FF;
+    transform: rotate(-2.5deg);
+}
+
+.fila:nth-child(10) .post {
+    background: #FFE261;
+    transform: rotate(1.9deg);
+}
+/*      SECCION LOS MAS      */
+
+
+.losmas{
+background-size: cover; 
+background-position: center; 
+background-attachment: fixed; 
+padding: 80px 40px; 
+font-family: 'Poppins', sans-serif;
+margin-top: 100px;
+text-align: center;
+font-family: "Patrick Hand", cursive;
+}
+
+.losmas-titulo{
+    position: relative;
+    display: inline-block;
+    font-size: 55px;
+    color: black;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    z-index: 1;
+}
+
+.losmas-titulo::before{
+    content: "";
+    position: absolute;
+    left: -15px;
+    right: -15px;
+    top: 25%;
+    height: 60%;
+    background: #F8FFA1;
+    transform: rotate(-1deg);
+    z-index: -1;
+}
+
+.losmas-subtitulo{
+text-align: center;
+color: #000000;
+margin-bottom: 60px;
+font-size: 30px;
+}
+
+.losmas-contenedor{
+width: 85%;
+margin: auto;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(320px,1fr));
+gap: 30px;
+}
+
+.losmas-card{
+background: linear-gradient(145deg,#1b1b1b,#111);
+border: 1px solid rgba(212,175,55,0.4);
+border-radius: 25px;
+padding: 30px;
+transition: all .3s ease;
+box-shadow: 0 0 20px rgba(0,0,0,0.5);
+margin-bottom: 30px;
+}
+
+.losmas-card:hover{
+transform: translateY(-8px);
+box-shadow: 0 0 25px rgba(212,175,55,0.4);
+}
+
+.losmas-img{
+width: 100%;
+height: 280px;
+object-fit: cover;
+border-radius: 18px;
+margin-bottom: 20px;
+border: 2px solid rgba(212,175,55,0.5);
+box-shadow: 0 0 20px rgba(212,175,55,0.25);
+transition: .3s;
+}
+
+.losmas-card:hover .losmas-img{
+transform: scale(1.03);
+}
+
+.losmas-categoria{
+color: #d4af37;
+font-size: 24px;
+margin-bottom: 10px;
+font-weight: bold;
+}
+
+.losmas-nombre{
+color: white;
+font-size: 22px;
+margin-bottom: 15px;
+}
+
+.losmas-descripcion{
+color: #d0d0d0;
+line-height: 1.7;
+font-size: 15px;
+}
+
+.frases{
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.titulo-frases{
+    font-family: "Patrick Hand", cursive;
+    font-size: 55px;
+    margin-bottom: 40px;
+}
+
+.pizarron{
+    max-width: 800px;
+    margin: auto;
+    background: #2d5a27;
+    border: 15px solid #8b5a2b;
+    border-radius: 10px;
+    padding: 60px 40px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.3);
+}
+
+#frase{
+    font-family: "Patrick Hand", cursive;
+    color: white;
+    font-size: 40px;
+    line-height: 1.5;
+    min-height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 2px 2px 2px rgba(255,255,255,.15);
+}
+
+.pizarron button{
+    margin-top: 20px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #F8FFA1;
+    font-family: "Patrick Hand", cursive;
+    font-size: 22px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.pizarron button:hover{
+    transform: scale(1.05);
+}
+
+#frase{
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    text-align: center;
+}
